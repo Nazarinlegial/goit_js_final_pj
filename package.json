@@ -5,8 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/goit_final_js_project/",
-    "preview": "vite preview --base=/goit_final_js_project/"
+    "build": "vite build --base=/goit_js_final_pj/",
+    "preview": "vite preview --base=/goit_js_final_pj/"
   },
   "devDependencies": {
     "glob": "^11.0.0",
